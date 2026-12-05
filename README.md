@@ -71,6 +71,16 @@ ESP32 DevKit
 ### System Architecture
 ![System Architecture](Images/System_Architecture.png)
 
+## Key Features
+
+- **ESP32-Based Embedded System:** Microcontroller-based wireless safety prototype.
+- **LoRa Communication:** Direct wireless communication between TX and RX units using SX1278 RA-02 modules.
+- **GPS Location Tracking:** NEO-6M GPS module for geographical coordinate acquisition.
+- **SOS Trigger:** Touch-based emergency signal activation using TTP223.
+- **Real-Time Display:** SSD1306 OLED displays GPS status and system information.
+- **Internet-Independent Communication:** LoRa communication operates without requiring internet connectivity.
+- **Dual-Unit Architecture:** Separate transmitter and receiver units for emergency signaling.
+
 ## Future Development
 
 - Receiver acknowledgment (ACK) and delivery confirmation

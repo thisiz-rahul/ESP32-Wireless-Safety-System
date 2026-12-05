@@ -69,7 +69,7 @@ ESP32 DevKit
 ![NEMBIT RX](Images/rx_working.jpeg)
 
 ### System Architecture
-![System Architecture](System_Architecture.png)
+![System Architecture](Images/System_Architecture.png)
 
 ## Future Development
 

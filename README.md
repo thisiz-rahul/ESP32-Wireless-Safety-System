@@ -60,16 +60,16 @@ ESP32 DevKit
 - GPS / NMEA Data Processing
 - SPI and I2C Interfaces
 
-## Project Gallery
+## Hardware Prototype
 
-### Transmitter (TX) Prototype
-![TX Prototype](Images/TX_Prototype.jpg)
+### Transmitter (TX)
+![NEMBIT TX](Images/tx_working.jpeg)
 
-### Receiver (RX) Prototype
-![RX Prototype](Images/RX_Prototype.jpg)
+### Receiver (RX)
+![NEMBIT RX](Images/rx_working.jpeg)
 
 ### System Architecture
-![System Architecture](Images/System_Architecture.png)
+![System Architecture](System_Architecture.png)
 
 ## Future Development
 

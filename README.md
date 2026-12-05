@@ -60,6 +60,17 @@ ESP32 DevKit
 - GPS / NMEA Data Processing
 - SPI and I2C Interfaces
 
+## Project Gallery
+
+### Transmitter (TX) Prototype
+![TX Prototype](Images/TX_Prototype.jpg)
+
+### Receiver (RX) Prototype
+![RX Prototype](Images/RX_Prototype.jpg)
+
+### System Architecture
+![System Architecture](Images/System_Architecture.png)
+
 ## Future Development
 
 - Receiver acknowledgment (ACK) and delivery confirmation
